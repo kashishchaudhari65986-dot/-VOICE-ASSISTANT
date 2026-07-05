@@ -1,0 +1,8 @@
+{
+  "name": "Nova AI",
+  "description": "A premium, futuristic, and smooth AI Voice Assistant landing page and interactive voice-chat interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
